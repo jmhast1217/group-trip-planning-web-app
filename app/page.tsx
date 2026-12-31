@@ -31,18 +31,17 @@ export default function Home() {
   return (
     <>
       <header className="top home">
-        <h1>One trip the whole group can say yes to</h1>
-        <p>Share a link. Everyone adds their budget, dates and interests. Get three ideas and vote.</p>
+        <h1>Plan a group trip</h1>
+        <p>Share a link, collect everyone's budget and dates, then vote on three trip ideas.</p>
       </header>
       <main>
         <form className="card" onSubmit={create}>
-          <h2>Start a trip</h2>
           <label>
-            Trip name
-            <input name="name" required maxLength={60} placeholder="Summer with the old crew" autoComplete="off" />
+            Trip or group name
+            <input name="name" required maxLength={60} placeholder="Enter a trip or group name" autoComplete="off" />
           </label>
           <label>
-            Currency for budgets
+            Currency
             <select name="currency" defaultValue="USD">
               {CURRENCIES.map((c) => <option key={c}>{c}</option>)}
             </select>

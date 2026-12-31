@@ -217,16 +217,16 @@ function AnswerForm({ trip, act, busy, done }: Part & { done: () => void }) {
       <h2>Your answers</h2>
       <label>
         Your name
-        <input name="name" required maxLength={40} defaultValue={me?.name} autoComplete="given-name" />
+        <input name="name" required maxLength={40} defaultValue={me?.name} placeholder="Enter your name" autoComplete="given-name" />
       </label>
       <label>
         Most you can spend, in {trip.currency}
-        <input name="budget" type="number" inputMode="numeric" required min={50} max={100000} step={1} defaultValue={me?.budget} aria-describedby="budget-note" />
+        <input name="budget" type="number" inputMode="numeric" required min={50} max={100000} step={1} defaultValue={me?.budget} placeholder="Enter your maximum budget" aria-describedby="budget-note" />
         <span className="note" id="budget-note">For the whole trip, travel included. Your friends won't see this number.</span>
       </label>
       <label>
         City you'd leave from
-        <input name="city" required maxLength={60} defaultValue={me?.city} placeholder="Chicago" autoComplete="address-level2" />
+        <input name="city" required maxLength={60} defaultValue={me?.city} placeholder="Enter your city" autoComplete="address-level2" />
       </label>
       <fieldset>
         <legend>When you're free</legend>
@@ -253,7 +253,7 @@ function AnswerForm({ trip, act, busy, done }: Part & { done: () => void }) {
       </fieldset>
       <label>
         What you like to do
-        <textarea name="interests" required maxLength={500} rows={3} defaultValue={me?.interests} placeholder="Hiking, good food, no early mornings" />
+        <textarea name="interests" required maxLength={500} rows={3} defaultValue={me?.interests} placeholder="Enter activities, food and places you enjoy" />
       </label>
       <p className="note">
         Your budget, city, dates and interests are used by an AI service to suggest trips. Your name isn't sent to it.
