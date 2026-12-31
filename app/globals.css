@@ -4,6 +4,7 @@
   --fill: #f5f5f5;
   --line: #e2e2e2;
   --edge: #8c8c8c;
+  --accent: #1f4d3a;
   --yes: #2b6b4a;
   --no: #a1401f;
   color-scheme: light;
@@ -68,8 +69,8 @@ button {
 .card > button, .card form > button { width: 100%; }
 .row { display: flex; gap: .625rem; }
 .row button { flex: 1; }
-.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
-@media (hover: hover) { button:not(:disabled):hover { background: var(--fill); } .primary:not(:disabled):hover { background: #3a3a3a; border-color: #3a3a3a; } }
+.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+@media (hover: hover) { button:not(:disabled):hover { background: var(--fill); } .primary:not(:disabled):hover { background: #2a644c; border-color: #2a644c; } }
 button:disabled { cursor: default; background: #ededed; border-color: #ededed; color: #666; }
 .quiet { border: 0; background: none; padding: 0 .25rem; min-height: 2.75rem; font-weight: 500; font-size: .9375rem; text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
